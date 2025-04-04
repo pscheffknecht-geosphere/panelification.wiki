@@ -53,11 +53,6 @@ Panelification runs in its own conda environment, which can be created with the 
 ### Adding Your Own Simulations
 ### Adding Your Own Observations
 
-## Output
-### Classical Scores
-### FSS Panel Explained
-### Condensed Weighted FSS
-
 ## Parameters
 ### Rain
 ### Hail
