@@ -29,6 +29,8 @@ The option `--draw_p90` activates hatching the 10% of grid points with the highe
 ### Time Series
 When using `--rank_score_time_series`, the user can specify a list of scores which are calculated by Panelification. For each of the given scores, a plot is produced that shows the corresponding score for each of the models in the comparison. Each model configuration will be represented by a line plot where the score is shown for each init time of the model. In many cases, this results in scores that will improve from left to right, as the simulation lead time decreases.
 
+![grafik](https://github.com/user-attachments/assets/95fefbb3-3779-46c7-bb44-b4d8d3c63602)
+
 ## ASCII Files
 In addition to the graphics, Panelification will also store scores in ASCII files, which are located in `SCORES`. This includes scalar values, the FSS is *not* stored here. See below.
 
