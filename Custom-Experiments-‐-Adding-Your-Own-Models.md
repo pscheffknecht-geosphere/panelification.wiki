@@ -1,5 +1,5 @@
 ## The `custom_experiments_*.py` File
-Custom experiments are defined in dictionaries, which have an entry for each model configuration. Below is an example of some models defined for ATOS.
+Custom experiments are defined in dictionaries, which have an entry for each model configuration. Below is an example of some models defined for ATOS. Note that the `--custom_experiment_file` command line argument will let you pick which file to use. This also allows users to neatly separate anything immediate and short term from other models that they may use on a regular basis.
 
 ```python
 # examples of custom experiments   
